@@ -16,7 +16,7 @@ def run(jit,seed):
     return [g/avg for g in gaps]
 print("target: small 5.0 medium 51.8 big 33.2 huge 10.1")
 rows=[]
-for jit in [0.25,0.3,0.35,0.4,0.45,0.5]:
+for jit in [0.5,0.55,0.6,0.7,0.8,1.0]:
     vals=[]
     for s in range(10): vals+=run(jit,s)
     small=100*sum(1 for v in vals if v<0.5)/len(vals)
