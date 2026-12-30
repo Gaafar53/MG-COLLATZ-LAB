@@ -39,7 +39,7 @@ a1_pts = [(x, psi_approx(x,1)) for x in xs]
 a50_pts = [(x, psi_approx(x,50)) for x in xs]
 
 lines = []
-lines.append(chr(60) + 'svg width=900 height=500 style=background:white' + chr(62))
+lines.append(chr(60) + 'svg xmlns=' + chr(34) + 'http://www.w3.org/2000/svg' + chr(34) + ' width=' + chr(34) + '900' + chr(34) + ' height=' + chr(34) + '500' + chr(34) + chr(62))
 lines.append('<text x="50" y="30" font-size="20" font-family="sans-serif">Riemann: zeros draw the primes psi(x)</text>')
 lines.append('<line x1="50" y1="450" x2="850" y2="450" stroke="black"/>')
 lines.append('<line x1="50" y1="50" x2="50" y2="450" stroke="black"/>')
