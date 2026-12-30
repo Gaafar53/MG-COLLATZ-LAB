@@ -15,7 +15,7 @@ def run(a0,seed):
                 gbar=1.0/(d*d)
                 g=gbar/(1-math.exp(-math.sqrt(gbar/a0))) if a0>0 else gbar
                 force+=(1 if d>0 else -1)*g
-            moved.append((a+max(-0.2,min(0.2,force*0.01))+random.uniform(-0.1,0.1))%L)
+            moved.append((a+max(-0.2,min(0.2,force*0.01))+random.uniform(-0.3,0.3))%L)
         ants=sorted(moved)
     gaps=[ants[i+1]-ants[i] for i in range(N-1)]+[L-ants[-1]+ants[0]]
     avg=sum(gaps)/len(gaps)
@@ -28,7 +28,7 @@ def numvar(p,L):
     return sum((c-m)**2 for c in counts)/len(counts)
 print("target zeros: small 5.0 medium 51.8 var5 0.254 var10 0.244")
 rows=[]
-for a0 in [0,0.01,0.1,1.0,10.0]:
+for a0 in [0,0.5,1.0,2.0,5.0]:
     small=[];med=[];v5=[];v10=[]
     for s in range(5):
         p,g=run(a0,s)
