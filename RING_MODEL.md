@@ -20,3 +20,8 @@
 - At limit 0.5 rings do not overlap, avg radius/half-gap = 0.26.
 - Rings touch at limit about 2.
 - Midpoint between neighbors: |zeta| avg 2.09, stable with height.
+
+## Ring shape
+- Small rings (limit 0.5) closed both sides.
+- Larger rings (limit >=1) open toward 1, C-shaped, because zeta -> 1 on the right.
+- Left side reaches limit quickly, distance shrinks with height.
