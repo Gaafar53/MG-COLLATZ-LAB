@@ -65,3 +65,8 @@
 - Partner pair meeting at center gives double zero with slope 0.
 - Weakest real slope in first 200 zeros: 0.793, rest above 1.13.
 - No real zero near double-zero meeting.
+
+## Zero orbit and wave
+- Off center: 4 images, rectangle. On center: 2 images.
+- Prime wave size x^a: a=0.7 wave is 15.85x a=0.5 wave at x=1e6, growing.
+- Center is quietest place for primes.
