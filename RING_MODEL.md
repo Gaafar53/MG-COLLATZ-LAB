@@ -15,3 +15,8 @@
 - |xi'(rho)| decays like exp(-pi*t/4), log10 slope about -0.33 per unit t.
 - After compensating: corrected approx 0.9 * t^2.
 - So |xi'(rho)| approx 0.9 * t^2 * exp(-pi*t/4).
+
+## Rings touching
+- At limit 0.5 rings do not overlap, avg radius/half-gap = 0.26.
+- Rings touch at limit about 2.
+- Midpoint between neighbors: |zeta| avg 2.09, stable with height.
