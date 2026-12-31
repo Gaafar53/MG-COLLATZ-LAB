@@ -10,3 +10,8 @@
 - Ring around zero: left/right ratio = (t/2pi)^r exactly.
 - Compressed toward 1, stretched toward 0, more with height.
 - xi function removes compression: ratio = 1 exactly, rings symmetric.
+
+## xi ring strength
+- |xi'(rho)| decays like exp(-pi*t/4), log10 slope about -0.33 per unit t.
+- After compensating: corrected approx 0.9 * t^2.
+- So |xi'(rho)| approx 0.9 * t^2 * exp(-pi*t/4).
