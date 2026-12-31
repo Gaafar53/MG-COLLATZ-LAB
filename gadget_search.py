@@ -44,7 +44,7 @@ def cycle_lengths(g,n):
     return lens
 
 best=[]
-for n in [7,8,9,10]:
+for n in [7,9,11]:
     seen=set()
     for trial in range(3000):
         edges=random_gadget(n)
