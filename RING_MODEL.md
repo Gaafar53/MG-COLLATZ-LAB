@@ -85,3 +85,8 @@
 - Valley curvature grows with height: 2.30, 4.43, 5.06, 6.32.
 - Ring diameter sideways longer than vertical, avg ratio 1.051, 87 of 100.
 - Rings slightly stretched sideways.
+
+## xi ring diameter
+- 37 of 50 xi rings open upward, 13 closed.
+- Sideways diameter almost constant about 0.94.
+- Closed xi rings ratio 0.748, stretched vertically, opposite of zeta.
