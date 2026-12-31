@@ -49,3 +49,8 @@
 - Fake off-center zero with mirror partner: valley bottom stays at center.
 - But valley depth shrinks as fake zero moves off center, strongest near its height.
 - Depth measures closeness to center, valley alone is not proof.
+
+## Valley from zero factors
+- Product over zero factors reproduces valley depth exactly.
+- Nearest 2 zeros give most of depth, rest is small collective tail.
+- Valley is mostly local, dug by neighboring zeros.

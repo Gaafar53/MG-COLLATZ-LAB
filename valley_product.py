@@ -1,34 +1,20 @@
-import subprocess, math
-from mpmath import mp, zeta, gamma, pi, zetazero
+from mpmath import mp, zeta, zetazero, gamma, pi
+mp.dps=15
+def xi(s):
+    return 0.5*s*(s-1)*pi**(-s/2)*gamma(s/2)*zeta(s)
+zeros=[zetazero(n) for n in range(1,201)]
 
-mp.dps = 30
+def product_ratio(t):
+    s=0.9+1j*t
+    s0=0.5+1j*t
+    r=1.0
+    for rho in zeros:
+        for rr in [rho,rho.conjugate()]:
+            r*=abs(1-s/rr)/abs(1-s0/rr)
+    return r
 
-def xi_from_w(w):
-    s = (w + 1) / 2
-    return mp.mpf('0.5') * s * (s - 1) * pi**(-s/2) * gamma(s/2) * zeta(s)
-
-rows = []
-print("n    real depth%   product depth%")
-for n in [1,2,5,9,10,20,40,50,60]:
-    t1 = float(zetazero(n).imag); t2 = float(zetazero(n+1).imag)
-    T = t1 + t2
-    c = abs(xi_from_w(1j*T)); e = abs(xi_from_w(mp.mpf('0.9') + 1j*T))
-    real = float((e-c)/c*100)
-    # product of distances to nearest two zeros, in w coordinates
-    half = (2*t2 - 2*t1)/2
-    pc = half*half
-    pe = math.sqrt(0.9**2 + half**2)**2
-    prod = (pe-pc)/pc*100
-    print("%-4d %10.2f%% %13.2f%%" % (n, real, prod))
-    rows.append((n, real, prod))
-
-with open("VALLEY_PRODUCT.md", "w") as f:
-    f.write("# Valley depth: real vs two-zero product\n\n")
-    f.write("| n | Real depth % | Product depth % |\n|---|---|---|\n")
-    for n,r,p in rows:
-        f.write("| %d | %.2f | %.2f |\n" % (n,r,p))
-
-subprocess.run(["git", "add", "valley_product.py", "VALLEY_PRODUCT.md"])
-subprocess.run(["git", "commit", "-m", "valley depth two zero product"])
-r = subprocess.run(["git", "push"], capture_output=True, text=True)
-print("github:", "OK" if r.returncode == 0 else r.stderr[-300:])
+for i in [0,4,9,24,49]:
+    t=float((zeros[i].imag+zeros[i+1].imag)/2)
+    actual=float(abs(xi(0.9+1j*t))/abs(xi(0.5+1j*t)))
+    pred=product_ratio(t)
+    print("midpoint %2d t=%6.1f actual=%.3f product=%.3f"%(i+1,t,actual,pred))
