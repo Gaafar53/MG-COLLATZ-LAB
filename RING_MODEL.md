@@ -59,3 +59,9 @@
 - Correlation gap vs valley depth: -0.671.
 - Smallest gaps avg depth 1.864, largest gaps 1.114.
 - Close neighbors: rings touching, deep valley. Far neighbors: shallow valley.
+
+## Pair meeting at center
+- Mirror fixed point is only a=1/2, since a=1-a.
+- Partner pair meeting at center gives double zero with slope 0.
+- Weakest real slope in first 200 zeros: 0.793, rest above 1.13.
+- No real zero near double-zero meeting.
