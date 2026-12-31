@@ -75,3 +75,8 @@
 - Normalized gaps: std 0.360 vs random 0.895.
 - No gaps below 0.2, random has 36 of 200.
 - Zeros repel each other like charges.
+
+## Repulsion sideways
+- Displaced zero: sideways repulsion force positive, pushes off center.
+- Strongest push from mirror partner.
+- Repulsion alone is against center, need confining force like gamma wall.
