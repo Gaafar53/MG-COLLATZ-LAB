@@ -37,3 +37,9 @@
 - Valley in 100 of 100 midpoints, avg ratio at a=0.9 is 1.283.
 - Valley deepens with height: 1.191, 1.376, 1.434, 1.551 over 200 midpoints.
 - Picture: center holds zeros, wall toward 1 grows with height. Not a proof.
+
+## Valley source
+- Zeta falls toward 1: avg ratio 0.705 from center to a=0.9.
+- Gamma part rises: avg ratio 1.826. s(s-1) part flat: 1.000.
+- Gamma wins, product 1.283, valley is born.
+- Gamma ratio = (t/2pi)^0.2 exactly, same factor as ring compression.
