@@ -43,3 +43,9 @@
 - Gamma part rises: avg ratio 1.826. s(s-1) part flat: 1.000.
 - Gamma wins, product 1.283, valley is born.
 - Gamma ratio = (t/2pi)^0.2 exactly, same factor as ring compression.
+
+## Valley everywhere and fake zero
+- Valley at random heights: 100 of 100, center minimum 50 of 50, median ratio 1.305.
+- Fake off-center zero with mirror partner: valley bottom stays at center.
+- But valley depth shrinks as fake zero moves off center, strongest near its height.
+- Depth measures closeness to center, valley alone is not proof.
