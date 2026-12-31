@@ -30,3 +30,10 @@
 - Right = left exactly, symmetric around center.
 - Down about 0.45, up open because xi decays upward.
 - Zeta rings open toward 1, xi rings open upward.
+
+## Center valley
+- Zeta: no valley, |zeta| decreases monotonically toward 1 between zeros.
+- xi: valley at center, minimum at a=0.5, symmetric rise both sides.
+- Valley in 100 of 100 midpoints, avg ratio at a=0.9 is 1.283.
+- Valley deepens with height: 1.191, 1.376, 1.434, 1.551 over 200 midpoints.
+- Picture: center holds zeros, wall toward 1 grows with height. Not a proof.
