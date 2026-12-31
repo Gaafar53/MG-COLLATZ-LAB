@@ -54,3 +54,8 @@
 - Product over zero factors reproduces valley depth exactly.
 - Nearest 2 zeros give most of depth, rest is small collective tail.
 - Valley is mostly local, dug by neighboring zeros.
+
+## Rings and valley unified
+- Correlation gap vs valley depth: -0.671.
+- Smallest gaps avg depth 1.864, largest gaps 1.114.
+- Close neighbors: rings touching, deep valley. Far neighbors: shallow valley.
