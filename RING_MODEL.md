@@ -70,3 +70,8 @@
 - Off center: 4 images, rectangle. On center: 2 images.
 - Prime wave size x^a: a=0.7 wave is 15.85x a=0.5 wave at x=1e6, growing.
 - Center is quietest place for primes.
+
+## Zero repulsion
+- Normalized gaps: std 0.360 vs random 0.895.
+- No gaps below 0.2, random has 36 of 200.
+- Zeros repel each other like charges.
