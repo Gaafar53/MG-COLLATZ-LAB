@@ -80,3 +80,8 @@
 - Displaced zero: sideways repulsion force positive, pushes off center.
 - Strongest push from mirror partner.
 - Repulsion alone is against center, need confining force like gamma wall.
+
+## Valley curvature and ring diameter
+- Valley curvature grows with height: 2.30, 4.43, 5.06, 6.32.
+- Ring diameter sideways longer than vertical, avg ratio 1.051, 87 of 100.
+- Rings slightly stretched sideways.
