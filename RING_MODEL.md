@@ -25,3 +25,8 @@
 - Small rings (limit 0.5) closed both sides.
 - Larger rings (limit >=1) open toward 1, C-shaped, because zeta -> 1 on the right.
 - Left side reaches limit quickly, distance shrinks with height.
+
+## xi ring shape
+- Right = left exactly, symmetric around center.
+- Down about 0.45, up open because xi decays upward.
+- Zeta rings open toward 1, xi rings open upward.
