@@ -29,3 +29,8 @@
 - Definitions of x, a, h, g to be stated.
 - Classification of collisions by continuation.
 - Curvature scan above t=100 with log formula.
+
+## Negative region width
+- Quartet contribution negative within distance a of its height, flips at ratio 0.99999 of a.
+- a=0.25: -32.0 at center, 0 at distance 0.24999, positive beyond.
+- Negative region width is 2a.
