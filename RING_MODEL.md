@@ -173,3 +173,8 @@
 ## Big ring catches second zero
 - Winding stays 1 up to R=6.5, jumps to 2 at R=7.
 - Jump at distance to second zero 6.89.
+
+## Huge ring catches trivial zeros and pole
+- R=11 winding 3, R=15 winding 4, R=20 winding 10.
+- Trivial zeros at -2,-4,-6,... each add 1, pole at s=1 subtracts 1.
+- Riemann is only about zeros inside the strip.
