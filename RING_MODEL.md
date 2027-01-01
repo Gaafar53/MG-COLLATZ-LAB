@@ -169,3 +169,7 @@
 - Small ring R=0.05 speed ratio 1.04, almost uniform.
 - R=2 ratio 5.21, total still 1.
 - Bigger ring feels left explosion and right opening more.
+
+## Big ring catches second zero
+- Winding stays 1 up to R=6.5, jumps to 2 at R=7.
+- Jump at distance to second zero 6.89.
