@@ -206,3 +206,8 @@
 ## Xi valley curvature positive
 - Curvature at center positive at t=10..100 tested.
 - Spike 20 at t=50 near zero at 49.77, valley narrows around zero.
+
+## Heat collision model
+- Two zeros approach on line, collide, then escape sideways.
+- De Bruijn-Newman Lambda between 0 and 0.22 proven.
+- Riemann means Lambda <= 0, exactly at edge.
