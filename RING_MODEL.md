@@ -371,3 +371,7 @@
 ## Winding over 1000 years
 - One turn in 1000 years: 0.36 degrees per year, 3.548 arcseconds per day.
 - Started 1027, completes exactly in 2027.
+
+## Winding 1000 light years
+- Circumference 1000 ly: R=159.2 ly, one turn at c takes 1000 years.
+- Radius 1000 ly: circumference 6283 ly, one turn 6283 years.
