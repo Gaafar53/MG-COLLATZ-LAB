@@ -155,3 +155,7 @@
 ## One turn in 6 hours
 - Full turn in 6 hours, 4 turns per day.
 - Hourly steps of 60 degrees still give total winding 1.000.
+
+## Different speeds per zero
+- Periods 6h, 12h, 24h, 3h: after 6h turns 1, 0.497, 0.232, 2.
+- Completed turns exact, partial turns off because phase speed varies.
