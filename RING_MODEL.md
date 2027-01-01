@@ -268,3 +268,8 @@
 - Input circle maps to output loop around zero.
 - Size ratio 1.01 at R=0.01, 5.34 at R=2, egg shape grows.
 - Same ratios as phase speed variation.
+
+## Spin loop around empty midpoint
+- Green output loop around first zero encloses red origin.
+- Purple output loop around midpoint of zeros 1 and 2 does not enclose origin.
+- Winding seen by eye.
