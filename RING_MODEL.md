@@ -110,3 +110,8 @@
 - Left partner stronger by (t/2pi)^(2d), grows with height and displacement.
 - Near edge a=0.99 min |zeta| 0.330 in sample, far from zero.
 - Even a=0.8 min 0.229. Edge is protected.
+
+## 3-4-1 trick
+- |zeta(s)|^3 |zeta(s+it)|^4 |zeta(s+2it)| >= 1 for s>1.
+- If zero at edge 1+it, middle factor order 4 beats pole order 3, product -> 0.
+- Contradiction, so no zero at edge. First edge protection proof.
