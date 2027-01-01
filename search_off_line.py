@@ -1,7 +1,7 @@
 from mpmath import mp, zeta
 mp.dps=8
 best=[]
-for ti in range(100,501,5):
+for ti in range(500,1001,5):
     t=ti/10
     for si in range(1,10):
         sigma=si/10

@@ -355,3 +355,7 @@
 - Grid sigma 0.1-0.9 excluding 0.5, t 10-50.
 - Smallest |zeta| 0.1098 at sigma=0.6 t=21, shadow of zero 2.
 - No near-zero off the line in this region.
+
+## Search off line higher
+- t 50-100 smallest |zeta| 0.1923 at sigma=0.6 t=87.5.
+- Shadow weaker higher up, derivative larger.
