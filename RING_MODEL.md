@@ -202,3 +202,7 @@
 - On-center fake: minimum 0 at a=0.5.
 - Escaped beta=0.7: minima 0 at a=0.3 and 0.7, center rises to 64.
 - One valley splits into two valleys.
+
+## Xi valley curvature positive
+- Curvature at center positive at t=10..100 tested.
+- Spike 20 at t=50 near zero at 49.77, valley narrows around zero.
