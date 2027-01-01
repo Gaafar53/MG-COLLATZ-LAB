@@ -342,3 +342,7 @@
 ## Zero at light speed
 - Point circling zero at c, R=1 one turn 20.96 ns, 4.77e7 turns/sec.
 - Slowed 100000x in zero_light.wav: 239, 477, 954, 4771 Hz.
+
+## Zero travelling at light speed
+- Up the line at c: 1 us reaches t=314, about 145 zeros.
+- 1 sec reaches t=3e8, about 7.96e8 zeros passed.
