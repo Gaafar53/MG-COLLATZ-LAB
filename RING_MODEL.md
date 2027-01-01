@@ -385,3 +385,9 @@
 - xi(s) equals xi(1-s) exactly, xi(2-s) different. Mirror breaks if center=1.
 - Smallest |zeta| on sigma=1 up to t=50 is 0.3262 at t=14.10, shadow of first zero.
 - 1 is wall of strip, 0.5 is mirror center.
+
+## Gravity curvature components
+- V=|xi|^2, V''/2 = A+B, A=|xi'|^2, B=Re(xi'' conj xi).
+- t=0.1..100 step 0.1: margin 1+B/A positive at all 1000 heights.
+- Worst t=10.8, B/A=-0.7048, margin 0.2952. B negative 436 times, never wins.
+- Sign equals horizontal log|xi| curvature, Hadamard sum over zeros.
