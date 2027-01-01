@@ -298,3 +298,11 @@
 ## Opposite spin
 - Zero1 counterclockwise, zero2 clockwise, same speed.
 - Output angle sum steady -3.6 degrees.
+
+## Double speed spin
+- Zero2 input angle double zero1.
+- zero2 - 2*zero1 output angle steady about -30.7 degrees.
+
+## Overlay, half ring
+- Zero1 R=1 avg output size 0.828, zero2 R=0.5 avg 0.582.
+- Ratio 0.70 not 0.50, larger derivative of zero2 compensates.
