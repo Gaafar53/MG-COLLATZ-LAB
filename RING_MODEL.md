@@ -100,3 +100,8 @@
 - Right ceiling about 1, opening limit avg 0.968.
 - Up/down ceiling avg 2.092 at midpoint to neighbor, stable.
 - Left no ceiling, |zeta| explodes, stronger with height.
+
+## Left explosion is mirror amplification
+- |zeta(a+it)| / |zeta(1-a+it)| = (t/2pi)^(0.5-a) exactly.
+- Left explosion is right value near 1 amplified by mirror factor.
+- Amplification grows with height and distance left.
