@@ -391,3 +391,8 @@
 - t=0.1..100 step 0.1: margin 1+B/A positive at all 1000 heights.
 - Worst t=10.8, B/A=-0.7048, margin 0.2952. B negative 436 times, never wins.
 - Sign equals horizontal log|xi| curvature, Hadamard sum over zeros.
+
+## Quartet negative test
+- Off-line quartet at its height contributes about -2/a^2.
+- a=0.49 gives -8.329, a=0.1 gives -200, vs critical neighbors +0.0719.
+- Any off-line zero flips curvature sign clearly at its height.
