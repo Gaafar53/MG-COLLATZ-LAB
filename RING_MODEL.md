@@ -318,3 +318,9 @@
 - Zero t times 20 = frequency: 283, 420, 500, 608, 659 Hz for first five.
 - Derivative size = loudness, spin angle = phase.
 - zeros.wav: five tones alone, then all together as chord.
+
+## Zeros as words
+- t mod 28 letters: gibberish, jr repeats twice.
+- Gap letters: gibberish.
+- Spin angle letters: gibberish, letters cluster mid-alphabet.
+- Spin angles stay between -57 and +59 degrees for first 28 zeros.
