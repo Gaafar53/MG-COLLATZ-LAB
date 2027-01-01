@@ -151,3 +151,7 @@
 - Forward turn completes +1 in 24h, reverse -1, cubed +3.
 - Phase speed not uniform, faster near half turn.
 - Clock angle = day fraction times 360 degrees around zero.
+
+## One turn in 6 hours
+- Full turn in 6 hours, 4 turns per day.
+- Hourly steps of 60 degrees still give total winding 1.000.
