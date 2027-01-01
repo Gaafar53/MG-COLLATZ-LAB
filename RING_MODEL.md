@@ -324,3 +324,6 @@
 - Gap letters: gibberish.
 - Spin angle letters: gibberish, letters cluster mid-alphabet.
 - Spin angles stay between -57 and +59 degrees for first 28 zeros.
+
+## Twenty zeros sound
+- Frequencies 283 to 1543 Hz, melody then big chord in zeros20.wav.
