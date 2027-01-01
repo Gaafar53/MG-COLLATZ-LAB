@@ -216,3 +216,8 @@
 - Smallest gap 0.716 between zeros 91-92, average gap 2.246.
 - Largest gap 6.887 between first two zeros.
 - Zeros repel, no near collision in first 100.
+
+## Closest zeros first 100
+- Smallest gap 0.716 between zeros 91-92, average gap 2.246.
+- Largest gap 6.887 between first two zeros.
+- Zeros repel, no near collision in first 100.
