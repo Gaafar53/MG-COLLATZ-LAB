@@ -19,7 +19,7 @@ worst_B = None
 
 print("MG CURVATURE COMPONENT ANALYSIS", flush=True)
 
-for i in range(1, 1001):
+for i in range(1001, 2001):
     t = mp.mpf(i) / 10
     s = mp.mpf('0.5') + 1j*t
 
