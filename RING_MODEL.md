@@ -327,3 +327,7 @@
 
 ## Twenty zeros sound
 - Frequencies 283 to 1543 Hz, melody then big chord in zeros20.wav.
+
+## Primes sound comparison
+- First 20 primes times 20 = 40 to 1420 Hz, melody then chord in primes.wav.
+- Compare with zeros20.wav 283 to 1543 Hz.
