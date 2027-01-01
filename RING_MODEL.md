@@ -335,3 +335,10 @@
 ## Zero prime duet
 - Alternating zero tone and prime tone, zero always higher.
 - duet.wav up-down melody.
+
+## Special values
+- zeta(0)=-0.5, zeta(-1)=-1/12, zeta(-2)=0 trivial zero, pole near s=1.
+
+## Zero at light speed
+- Point circling zero at c, R=1 one turn 20.96 ns, 4.77e7 turns/sec.
+- Slowed 100000x in zero_light.wav: 239, 477, 954, 4771 Hz.
