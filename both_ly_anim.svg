@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600">
+<rect width="600" height="600" fill="white"/>
+<text x="120" y="30" font-size="18">small 10s, big 62.8s per turn</text>
+<circle cx="300" cy="300" r="250" fill="none" stroke="purple" stroke-width="2"/>
+<circle cx="300" cy="300" r="40" fill="none" stroke="green" stroke-width="2"/>
+<circle cx="300" cy="300" r="4" fill="red"/>
+<g><circle cx="340" cy="300" r="6" fill="green"/>
+<animateTransform attributeName="transform" type="rotate" from="0 300 300" to="-360 300 300" dur="10s" repeatCount="indefinite"/></g>
+<g><circle cx="550" cy="300" r="6" fill="purple"/>
+<animateTransform attributeName="transform" type="rotate" from="0 300 300" to="-360 300 300" dur="62.8s" repeatCount="indefinite"/></g>
+</svg>
