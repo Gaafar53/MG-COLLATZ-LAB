@@ -221,3 +221,8 @@
 - Smallest gap 0.716 between zeros 91-92, average gap 2.246.
 - Largest gap 6.887 between first two zeros.
 - Zeros repel, no near collision in first 100.
+
+## Gap distribution shows repulsion
+- Normalized gaps first 200 zeros: none below 0.25, peak at 0.75-1.0.
+- Random would give about 22 percent below 0.25.
+- Zeros repel like GUE energy levels.
