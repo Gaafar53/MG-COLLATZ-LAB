@@ -226,3 +226,8 @@
 - Normalized gaps first 200 zeros: none below 0.25, peak at 0.75-1.0.
 - Random would give about 22 percent below 0.25.
 - Zeros repel like GUE energy levels.
+
+## GUE matrix gaps match zeros
+- Random Hermitian matrix gaps peak at 0.75-1.0, only 1.3 percent below 0.25.
+- Same shape as zero gaps.
+- Finding operator with zeros as eigenvalues would prove Riemann.
