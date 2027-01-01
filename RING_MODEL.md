@@ -273,3 +273,7 @@
 - Green output loop around first zero encloses red origin.
 - Purple output loop around midpoint of zeros 1 and 2 does not enclose origin.
 - Winding seen by eye.
+
+## Two zeros, two turns
+- Midpoint loop R=4 encloses zeros 1 and 2.
+- Output total turn 720.0 degrees, winding 2.00.
