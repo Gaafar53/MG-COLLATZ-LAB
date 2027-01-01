@@ -192,3 +192,8 @@
 ## Xi valley deepens with height
 - Median size ratio a=0.9 vs center: 1.05 at 20, 1.18 at 50, 1.30 at 100, 1.51 at 200.
 - Valley across strip deepens going up.
+
+## Xi minimum always at center in test
+- Scanning width at 39 heights from 10 to 60, minimum always at a=0.5.
+- Escaped zero would make minimum zero at its own location.
+- Proving valley for all heights would be Riemann in another form.
