@@ -401,3 +401,8 @@
 - At T=27, first 30 zeros total curvature contribution 0.4375.
 - Nearest shell [0,5) gives 0.3387 (77%), far shells small.
 - At T=25 contribution explodes 8482.8, zero at 25.0109 nearby.
+
+## Quartet discriminant collisions
+- D=11x^10-54x^8+243x^6-832x^4-304x^2-64.
+- Roots: quartet modulus 0.513578 angles 65.81/114.19, real pair 2.064752, quartet modulus 2.104538 angles 41.77/138.23.
+- Classification by continuation pending definition of x.
