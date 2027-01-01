@@ -136,3 +136,8 @@
 - Circle center 0.5+30i radius 20 winds 10, same as rectangle.
 - Shrinking circle: count drops stepwise as zeros exit.
 - Shape does not matter, any closed ring counts inside zeros.
+
+## Narrow and shifted rings
+- Narrow ring a 0.49 to 0.51 up to height 50 still winds 10.
+- Shifted rings outside center all wind 0, empty.
+- This verifies a finite height, not a proof for all heights.
