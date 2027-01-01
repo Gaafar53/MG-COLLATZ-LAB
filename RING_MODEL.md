@@ -309,3 +309,7 @@
 
 ## Exact half output
 - Zero2 needs R=0.360 for avg output 0.414, half of zero1 R=1 avg 0.828.
+
+## Equal size overlay
+- Zero2 needs R=0.696 for avg output 0.828, equal to zero1 R=1.
+- Same size eggs, squashed in different directions, crossing each other.

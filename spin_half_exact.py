@@ -7,7 +7,7 @@ def avg_size(n,R):
         th=2*math.pi*k/72
         s+=abs(complex(zeta(zetazero(n)+R*complex(math.cos(th),math.sin(th)))))
     return s/72
-target=avg_size(1,1.0)/2
+target=avg_size(1,1.0)
 print("target avg %.3f" % target)
 lo,hi=0.01,1.0
 for _ in range(20):
