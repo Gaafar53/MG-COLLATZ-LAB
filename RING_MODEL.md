@@ -277,3 +277,7 @@
 ## Two zeros, two turns
 - Midpoint loop R=4 encloses zeros 1 and 2.
 - Output total turn 720.0 degrees, winding 2.00.
+
+## Three zeros, three turns
+- Center average of zeros 1-3, R=6.
+- Output total turn 1080.0 degrees, winding 3.00.
