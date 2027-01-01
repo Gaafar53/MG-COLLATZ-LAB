@@ -306,3 +306,6 @@
 ## Overlay, half ring
 - Zero1 R=1 avg output size 0.828, zero2 R=0.5 avg 0.582.
 - Ratio 0.70 not 0.50, larger derivative of zero2 compensates.
+
+## Exact half output
+- Zero2 needs R=0.360 for avg output 0.414, half of zero1 R=1 avg 0.828.

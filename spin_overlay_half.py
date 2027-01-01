@@ -5,8 +5,8 @@ LT=chr(60)
 svg=[]
 svg.append(LT+'svg xmlns="http://www.w3.org/2000/svg" width="600" height="600">')
 svg.append(LT+'rect width="600" height="600" fill="white"/>')
-svg.append(LT+'text x="140" y="30" font-size="18">zero1 R=1, zero2 R=0.5 half'+LT+'/text>')
-for n,R,color in [(1,1.0,"green"),(2,0.5,"purple")]:
+svg.append(LT+'text x="140" y="30" font-size="18">zero1 R=1, zero2 R=0.36 exact half'+LT+'/text>')
+for n,R,color in [(1,1.0,"green"),(2,0.36,"purple")]:
     rho=zetazero(n); pts=[]
     for k in range(145):
         th=2*math.pi*k/144
