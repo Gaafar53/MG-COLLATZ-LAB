@@ -240,3 +240,7 @@
 - Explicit formula psi(x) from zero waves matches true psi.
 - x=200 true 206.15, 100 zeros give 206.08.
 - Escaped zero wave grows faster and breaks prime counting.
+
+## Escaped wave grows fast
+- At x=1e8 wave size beta=0.5 is 100, beta=0.9 is 158489.
+- One escaped zero breaks prime counting at large x.
