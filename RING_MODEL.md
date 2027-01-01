@@ -359,3 +359,7 @@
 ## Search off line higher
 - t 50-100 smallest |zeta| 0.1923 at sigma=0.6 t=87.5.
 - Shadow weaker higher up, derivative larger.
+
+## Count strip by winding
+- Rectangle sigma 0.1-0.9, t 10-50, total turn 3599.2, winding 10.00.
+- Exactly the 10 known zeros, none hidden off line in strip.
