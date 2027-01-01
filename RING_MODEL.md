@@ -346,3 +346,7 @@
 ## Zero travelling at light speed
 - Up the line at c: 1 us reaches t=314, about 145 zeros.
 - 1 sec reaches t=3e8, about 7.96e8 zeros passed.
+
+## Zero at everyday speeds
+- Walking 1 sec: no new zero. Car 30 m/s: about 7 zeros.
+- Sound 343 m/s: reaches t=357, about 173 zeros in 1 sec.
