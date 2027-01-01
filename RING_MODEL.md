@@ -211,3 +211,8 @@
 - Two zeros approach on line, collide, then escape sideways.
 - De Bruijn-Newman Lambda between 0 and 0.22 proven.
 - Riemann means Lambda <= 0, exactly at edge.
+
+## Closest zeros first 100
+- Smallest gap 0.716 between zeros 91-92, average gap 2.246.
+- Largest gap 6.887 between first two zeros.
+- Zeros repel, no near collision in first 100.
