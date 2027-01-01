@@ -313,3 +313,8 @@
 ## Equal size overlay
 - Zero2 needs R=0.696 for avg output 0.828, equal to zero1 R=1.
 - Same size eggs, squashed in different directions, crossing each other.
+
+## Zeros as sounds
+- Zero t times 20 = frequency: 283, 420, 500, 608, 659 Hz for first five.
+- Derivative size = loudness, spin angle = phase.
+- zeros.wav: five tones alone, then all together as chord.
