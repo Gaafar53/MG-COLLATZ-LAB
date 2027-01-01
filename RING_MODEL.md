@@ -164,3 +164,8 @@
 - Fastest on left side angle 180-210, speed 0.090 per half hour.
 - Slowest on right toward 1, speed 0.077.
 - Phase crawls near opening, runs near left explosion.
+
+## Phase speed vs radius
+- Small ring R=0.05 speed ratio 1.04, almost uniform.
+- R=2 ratio 5.21, total still 1.
+- Bigger ring feels left explosion and right opening more.
