@@ -254,3 +254,8 @@
 - sigma(n) ratio to bound 1.0056 at n=5040, last exception.
 - Worst after 5040 up to 10000 is 0.9769 at n=7560, below 1.
 - Robin inequality for all larger n is equivalent to Riemann.
+
+## Zero spins around itself
+- Input angle and output angle difference settles to 9.05 degrees for first zero.
+- Difference equals angle of zeta'(rho), size 0.7932.
+- Smaller ring, steadier spin difference.
