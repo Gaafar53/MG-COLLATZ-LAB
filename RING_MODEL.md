@@ -263,3 +263,8 @@
 ## Spin fingerprint per zero
 - First 10 zeros spin angles from -48.75 to +37.01 degrees, signs alternate irregularly.
 - Derivative size grows from 0.79 to about 1.4-1.9.
+
+## Spin output shape
+- Input circle maps to output loop around zero.
+- Size ratio 1.01 at R=0.01, 5.34 at R=2, egg shape grows.
+- Same ratios as phase speed variation.
