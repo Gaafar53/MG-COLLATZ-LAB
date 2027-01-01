@@ -231,3 +231,7 @@
 - Random Hermitian matrix gaps peak at 0.75-1.0, only 1.3 percent below 0.25.
 - Same shape as zero gaps.
 - Finding operator with zeros as eigenvalues would prove Riemann.
+
+## Zero counting formula
+- N(T) formula matches actual counts within 0.6 up to T=236.
+- Difference S(T) oscillates around zero.
