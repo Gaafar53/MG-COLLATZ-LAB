@@ -1,0 +1,40 @@
+import mpmath as mp
+
+mp.mp.dps = 80
+
+x0 = mp.mpc(
+    "-0.210483301504542396458202178555113851465813686518270733637920708014324754671",
+    "-0.468464175764711386957684961144251839843044380779202146927964373416794298033"
+)
+
+v0 = mp.mpc(
+    "-0.126895096288150978042852006476129448050962758383167793082318435875011310851",
+    "-0.672051802179241396685283719169145114710993902691089774184693760361560980947"
+)
+
+C = mp.mpc(
+    "1.21304672539803096309",
+    "-1.29467280970698513611"
+)
+
+predicted = 2*abs(C)*mp.sqrt(abs(x0))
+
+sqrt_v0 = mp.sqrt(v0)
+A = C/(2*x0*sqrt_v0)
+
+measured = mp.mpf("2.54288077270705781525555339509")
+
+print("PREDICTED COLLISION CONSTANT")
+print(mp.nstr(predicted, 40))
+
+print("\nMEASURED AT t=0.99999")
+print(mp.nstr(measured, 40))
+
+print("\nABSOLUTE DIFFERENCE")
+print(mp.nstr(abs(predicted-measured), 20))
+
+print("\nSINGULARITY COEFFICIENT A")
+print(mp.nstr(A, 40))
+
+print("\n|A|")
+print(mp.nstr(abs(A), 40))

@@ -411,3 +411,8 @@
 - Resultant factors degree 5 and degree 10 squared.
 - Degree 10 factor has exactly one root q in (0,0.07), inside (0.069,0.07).
 - q0=0.06957034210043789, min |x|=0.51357755420886776 exact isolation.
+
+## Puiseux constant check
+- Predicted collision constant 2.54288619167331309.
+- Measured at t=0.99999: 2.54288077270705782, difference 5.42e-6.
+- Singularity coefficient |A|=2.08858926077841880.
