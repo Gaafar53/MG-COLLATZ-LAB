@@ -197,3 +197,8 @@
 - Scanning width at 39 heights from 10 to 60, minimum always at a=0.5.
 - Escaped zero would make minimum zero at its own location.
 - Proving valley for all heights would be Riemann in another form.
+
+## Fake escaped zero splits valley
+- On-center fake: minimum 0 at a=0.5.
+- Escaped beta=0.7: minima 0 at a=0.3 and 0.7, center rises to 64.
+- One valley splits into two valleys.
