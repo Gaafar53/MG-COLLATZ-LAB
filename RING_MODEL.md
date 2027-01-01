@@ -126,3 +126,8 @@
 - Winding counts zeros inside, used to verify no escaped zero.
 - Charge between parallel grounded plates: center unstable, pulled to nearest plate.
 - Electrical plates alone against center, need external valley like gamma.
+
+## Plates with valley
+- Valley strength k=10 stabilizes near center, k=20 stabilizes all tested.
+- Plates pull out, external valley pulls back, stability depends on strength.
+- Gamma is the valley, curvature grows with height.
