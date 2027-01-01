@@ -235,3 +235,8 @@
 ## Zero counting formula
 - N(T) formula matches actual counts within 0.6 up to T=236.
 - Difference S(T) oscillates around zero.
+
+## Primes from zeros
+- Explicit formula psi(x) from zero waves matches true psi.
+- x=200 true 206.15, 100 zeros give 206.08.
+- Escaped zero wave grows faster and breaks prime counting.
