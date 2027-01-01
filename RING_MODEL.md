@@ -131,3 +131,8 @@
 - Valley strength k=10 stabilizes near center, k=20 stabilizes all tested.
 - Plates pull out, external valley pulls back, stability depends on strength.
 - Gamma is the valley, curvature grows with height.
+
+## Circular winding
+- Circle center 0.5+30i radius 20 winds 10, same as rectangle.
+- Shrinking circle: count drops stepwise as zeros exit.
+- Shape does not matter, any closed ring counts inside zeros.
