@@ -259,3 +259,7 @@
 - Input angle and output angle difference settles to 9.05 degrees for first zero.
 - Difference equals angle of zeta'(rho), size 0.7932.
 - Smaller ring, steadier spin difference.
+
+## Spin fingerprint per zero
+- First 10 zeros spin angles from -48.75 to +37.01 degrees, signs alternate irregularly.
+- Derivative size grows from 0.79 to about 1.4-1.9.
