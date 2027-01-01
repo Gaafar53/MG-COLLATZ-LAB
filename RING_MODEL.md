@@ -290,3 +290,7 @@
 - Two small loops around zeros 1 and 2, same input angle.
 - Output angle difference steady 21.6 to 21.8 degrees.
 - Difference equals spin fingerprint difference 9.05 - (-12.64).
+
+## Three zeros at once
+- Output differences steady: zero1-zero2 21.7, zero1-zero3 -10.1 degrees.
+- Three output eggs in spin_three.svg, each squashed its own way, all enclose origin.
