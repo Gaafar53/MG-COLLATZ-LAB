@@ -146,3 +146,8 @@
 - Triangle, square, pentagon, hexagon, octagon, circle around same zero all wind 1.
 - Same shapes around empty midpoint wind 0.
 - Minus zero is tiny rounding like 1e-17, not a real negative zero.
+
+## One turn in 24 hours
+- Forward turn completes +1 in 24h, reverse -1, cubed +3.
+- Phase speed not uniform, faster near half turn.
+- Clock angle = day fraction times 360 degrees around zero.
