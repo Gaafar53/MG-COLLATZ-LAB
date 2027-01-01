@@ -159,3 +159,8 @@
 ## Different speeds per zero
 - Periods 6h, 12h, 24h, 3h: after 6h turns 1, 0.497, 0.232, 2.
 - Completed turns exact, partial turns off because phase speed varies.
+
+## Phase speed around zero
+- Fastest on left side angle 180-210, speed 0.090 per half hour.
+- Slowest on right toward 1, speed 0.077.
+- Phase crawls near opening, runs near left explosion.
