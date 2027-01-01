@@ -350,3 +350,8 @@
 ## Zero at everyday speeds
 - Walking 1 sec: no new zero. Car 30 m/s: about 7 zeros.
 - Sound 343 m/s: reaches t=357, about 173 zeros in 1 sec.
+
+## Search off the line
+- Grid sigma 0.1-0.9 excluding 0.5, t 10-50.
+- Smallest |zeta| 0.1098 at sigma=0.6 t=21, shadow of zero 2.
+- No near-zero off the line in this region.
