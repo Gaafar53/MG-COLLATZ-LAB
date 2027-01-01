@@ -375,3 +375,8 @@
 ## Winding 1000 light years
 - Circumference 1000 ly: R=159.2 ly, one turn at c takes 1000 years.
 - Radius 1000 ly: circumference 6283 ly, one turn 6283 years.
+
+## Both light year loops
+- After 1000 years small loop closed 360, big loop at 57.3 degrees.
+- Big closes at 6283 years, small did 2261.9 degrees.
+- both_ly.svg drawn to scale.
