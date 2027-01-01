@@ -105,3 +105,8 @@
 - |zeta(a+it)| / |zeta(1-a+it)| = (t/2pi)^(0.5-a) exactly.
 - Left explosion is right value near 1 amplified by mirror factor.
 - Amplification grows with height and distance left.
+
+## Partner strength and forbidden edge
+- Left partner stronger by (t/2pi)^(2d), grows with height and displacement.
+- Near edge a=0.99 min |zeta| 0.330 in sample, far from zero.
+- Even a=0.8 min 0.229. Edge is protected.
