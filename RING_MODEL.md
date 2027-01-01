@@ -141,3 +141,8 @@
 - Narrow ring a 0.49 to 0.51 up to height 50 still winds 10.
 - Shifted rings outside center all wind 0, empty.
 - This verifies a finite height, not a proof for all heights.
+
+## Same zero, different shapes
+- Triangle, square, pentagon, hexagon, octagon, circle around same zero all wind 1.
+- Same shapes around empty midpoint wind 0.
+- Minus zero is tiny rounding like 1e-17, not a real negative zero.
