@@ -115,3 +115,8 @@
 - |zeta(s)|^3 |zeta(s+it)|^4 |zeta(s+2it)| >= 1 for s>1.
 - If zero at edge 1+it, middle factor order 4 beats pole order 3, product -> 0.
 - Contradiction, so no zero at edge. First edge protection proof.
+
+## Zero-free width
+- Proven forbidden zone near edge width about 1/(57 log t).
+- Width 0.0038 at t=100, shrinking to 0.000635 at t=1e12.
+- Riemann wants width 0.5, proven is thousandths.
