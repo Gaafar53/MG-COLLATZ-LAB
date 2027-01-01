@@ -380,3 +380,8 @@
 - After 1000 years small loop closed 360, big loop at 57.3 degrees.
 - Big closes at 6283 years, small did 2261.9 degrees.
 - both_ly.svg drawn to scale.
+
+## Center is half not one
+- xi(s) equals xi(1-s) exactly, xi(2-s) different. Mirror breaks if center=1.
+- Smallest |zeta| on sigma=1 up to t=50 is 0.3262 at t=14.10, shadow of first zero.
+- 1 is wall of strip, 0.5 is mirror center.
