@@ -331,3 +331,7 @@
 ## Primes sound comparison
 - First 20 primes times 20 = 40 to 1420 Hz, melody then chord in primes.wav.
 - Compare with zeros20.wav 283 to 1543 Hz.
+
+## Zero prime duet
+- Alternating zero tone and prime tone, zero always higher.
+- duet.wav up-down melody.
