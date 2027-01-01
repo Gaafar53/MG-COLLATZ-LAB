@@ -95,3 +95,8 @@
 - Diameter grows faster and faster, then opens near limit 1.
 - Opening limit avg 0.968, min 0.854, max 1.193 over 50 zeros.
 - Value 1 is ceiling of closed rings toward the right.
+
+## Ceilings in each direction
+- Right ceiling about 1, opening limit avg 0.968.
+- Up/down ceiling avg 2.092 at midpoint to neighbor, stable.
+- Left no ceiling, |zeta| explodes, stronger with height.
