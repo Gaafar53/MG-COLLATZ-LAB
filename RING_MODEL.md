@@ -183,3 +183,8 @@
 - Xi winding R=20 is 5, only strip zeros inside.
 - Zeta winding R=20 is 10, trivial zeros and pole pollute count.
 - Xi removes trivial zeros and pole.
+
+## Xi real on center, valley across
+- Xi imaginary part exactly 0 on center line, opposite signs symmetric sides.
+- Xi size smallest at center, grows sideways up to 2.113 at t=50 edges.
+- Center is valley bottom across strip too.
