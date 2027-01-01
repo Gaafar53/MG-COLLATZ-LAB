@@ -244,3 +244,8 @@
 ## Escaped wave grows fast
 - At x=1e8 wave size beta=0.5 is 100, beta=0.9 is 158489.
 - One escaped zero breaks prime counting at large x.
+
+## Mertens sum stays small
+- M(10000)=-23, ratio to sqrt(x) 0.23.
+- Worst ratio after 100 is 0.567 at x=199, below 1.
+- Riemann says Mertens grows no faster than sqrt(x) scale.
