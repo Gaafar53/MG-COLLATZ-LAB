@@ -178,3 +178,8 @@
 - R=11 winding 3, R=15 winding 4, R=20 winding 10.
 - Trivial zeros at -2,-4,-6,... each add 1, pole at s=1 subtracts 1.
 - Riemann is only about zeros inside the strip.
+
+## Xi huge ring counts clean
+- Xi winding R=20 is 5, only strip zeros inside.
+- Zeta winding R=20 is 10, trivial zeros and pole pollute count.
+- Xi removes trivial zeros and pole.
