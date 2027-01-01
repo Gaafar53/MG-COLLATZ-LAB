@@ -396,3 +396,8 @@
 - Off-line quartet at its height contributes about -2/a^2.
 - a=0.49 gives -8.329, a=0.1 gives -200, vs critical neighbors +0.0719.
 - Any off-line zero flips curvature sign clearly at its height.
+
+## Shell audit real zeros
+- At T=27, first 30 zeros total curvature contribution 0.4375.
+- Nearest shell [0,5) gives 0.3387 (77%), far shells small.
+- At T=25 contribution explodes 8482.8, zero at 25.0109 nearby.
