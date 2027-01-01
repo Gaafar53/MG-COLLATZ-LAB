@@ -120,3 +120,9 @@
 - Proven forbidden zone near edge width about 1/(57 log t).
 - Width 0.0038 at t=100, shrinking to 0.000635 at t=1e12.
 - Riemann wants width 0.5, proven is thousandths.
+
+## Winding ring and parallel plates
+- Ring around zero winds once, around ordinary point zero times.
+- Winding counts zeros inside, used to verify no escaped zero.
+- Charge between parallel grounded plates: center unstable, pulled to nearest plate.
+- Electrical plates alone against center, need external valley like gamma.
