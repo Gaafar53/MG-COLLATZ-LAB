@@ -188,3 +188,7 @@
 - Xi imaginary part exactly 0 on center line, opposite signs symmetric sides.
 - Xi size smallest at center, grows sideways up to 2.113 at t=50 edges.
 - Center is valley bottom across strip too.
+
+## Xi valley deepens with height
+- Median size ratio a=0.9 vs center: 1.05 at 20, 1.18 at 50, 1.30 at 100, 1.51 at 200.
+- Valley across strip deepens going up.
