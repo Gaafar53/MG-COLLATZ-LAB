@@ -90,3 +90,8 @@
 - 37 of 50 xi rings open upward, 13 closed.
 - Sideways diameter almost constant about 0.94.
 - Closed xi rings ratio 0.748, stretched vertically, opposite of zeta.
+
+## Diameter growth and opening limit
+- Diameter grows faster and faster, then opens near limit 1.
+- Opening limit avg 0.968, min 0.854, max 1.193 over 50 zeros.
+- Value 1 is ceiling of closed rings toward the right.
