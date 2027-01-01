@@ -406,3 +406,8 @@
 - D=11x^10-54x^8+243x^6-832x^4-304x^2-64.
 - Roots: quartet modulus 0.513578 angles 65.81/114.19, real pair 2.064752, quartet modulus 2.104538 angles 41.77/138.23.
 - Classification by continuation pending definition of x.
+
+## Exact radius certificate
+- Resultant factors degree 5 and degree 10 squared.
+- Degree 10 factor has exactly one root q in (0,0.07), inside (0.069,0.07).
+- q0=0.06957034210043789, min |x|=0.51357755420886776 exact isolation.
