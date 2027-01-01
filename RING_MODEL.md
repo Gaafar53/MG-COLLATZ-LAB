@@ -363,3 +363,7 @@
 ## Count strip by winding
 - Rectangle sigma 0.1-0.9, t 10-50, total turn 3599.2, winding 10.00.
 - Exactly the 10 known zeros, none hidden off line in strip.
+
+## Count strip by winding
+- Rectangle sigma 0.1-0.9, t 10-50, total turn 3599.2, winding 10.00.
+- Exactly the 10 known zeros, none hidden off line in strip.
