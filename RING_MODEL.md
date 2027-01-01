@@ -281,3 +281,12 @@
 ## Three zeros, three turns
 - Center average of zeros 1-3, R=6.
 - Output total turn 1080.0 degrees, winding 3.00.
+
+## Three zeros, three turns
+- Center average of zeros 1-3, R=6.
+- Output total turn 1080.0 degrees, winding 3.00.
+
+## Two zeros at once
+- Two small loops around zeros 1 and 2, same input angle.
+- Output angle difference steady 21.6 to 21.8 degrees.
+- Difference equals spin fingerprint difference 9.05 - (-12.64).
